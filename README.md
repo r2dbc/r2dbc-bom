@@ -1,8 +1,13 @@
-# Reactive Relational Database Connectivity Bill of Materials [![Java CI with Maven](https://github.com/r2dbc/r2dbc-bom/workflows/Java%20CI%20with%20Maven/badge.svg?branch=main)](https://github.com/r2dbc/r2dbc-bom/actions?query=workflow%3A%22Java+CI+with+Maven%22+branch%3Amain) [![Maven Central](https://maven-badges.herokuapp.com/maven-central/io.r2dbc/r2dbc-bom/badge.svg)](https://maven-badges.herokuapp.com/maven-central/io.r2dbc/r2dbc-bom)
+# Reactive Relational Database Connectivity Bill of Materials
 
 This project contains the Bill of Materials for [R2DBC][r].
 
 [r]: https://r2dbc.io
+
+# ⚠️ This project is archived
+
+The R2DBC BOM helped provide a consistent set of dependencies while the R2DBC specification was taking shape. 
+Today, each driver manages its own release cycle, and maintaining an aggregator BOM would add synchronization overhead across implementations without a clear benefit.
 
 ## Maven
 
